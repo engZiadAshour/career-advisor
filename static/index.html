@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerPath AI — Programming</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="orb one"></div><div class="orb two"></div>
+<div class="app">
+<header class="nav">
+  <a class="brand" href="#" onclick="show('landing');return false"><span class="brand-mark">✳</span><span>CareerPath <em>AI</em></span></a>
+  <div class="nav-right"><button class="theme-toggle" id="langBtn"></button><button class="theme-toggle" id="themeBtn"></button></div>
+</header>
+<main>
+<section class="view active" id="landing"><div class="hero"><div>
+  <div class="eyebrow"><i></i><span data-i="eyebrow"></span></div>
+  <h1 data-i="h1"></h1><p class="hero-copy" data-i="copy"></p>
+  <div class="actions"><button class="primary" onclick="start()" data-i="start"></button></div>
+</div></div></section>
+
+<section class="view" id="interview"><div class="interview-wrap">
+  <div class="interview-head"><span data-i="kicker"></span><span id="stepCount"></span></div>
+  <div class="progress-track"><div class="progress-fill" id="fill"></div></div>
+  <div class="glass question-card">
+    <h2 id="qTitle"></h2><p class="hint" id="qHint"></p><div id="area" class="options"></div>
+    <div class="question-footer"><span></span><div class="btn-row"><button class="btn back" id="backBtn" onclick="prev()" data-i="back"></button><button class="btn next" id="nextBtn" onclick="next()"></button></div></div>
+  </div>
+</div></section>
+
+<section class="view" id="analyzing"><div class="analyze"><div><div class="brain"><span>✳</span></div><h2 class="section-title dots" data-i="analyzing"></h2></div></div></section>
+
+<section class="view" id="results"><div class="results">
+  <div class="results-top"><div><div class="section-kicker" data-i="kicker"></div><h2 data-i="resT"></h2></div><button class="quiet-btn" onclick="start()" data-i="retake"></button></div>
+  <div class="career-grid" id="grid"></div>
+  <p class="muted" style="font-size:11px;margin:16px 4px" data-i="note"></p>
+</div></section>
+
+<section class="view" id="error"><div class="glass empty-error"><div style="font-size:42px">⚠</div><p class="muted" data-i="err"></p><button class="primary" onclick="show('landing')" data-i="home"></button></div></section>
+</main>
+<footer class="footer"><span>CareerPath AI · Prolog Expert System</span><span>KBS Project</span></footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
